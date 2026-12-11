@@ -1,6 +1,6 @@
 ![Reina Qose · Software development, data analysis, and applied AI](assets/profile-banner.svg)
 
-[Featured project](#featured-project) · [Explore portfolio](#portfolio) · [CV](https://github.com/reinaqose/my-cv) · [All repositories](https://github.com/reinaqose?tab=repositories)
+**[Interactive portfolio ↗](https://reinaqose.github.io/reinaqose/)** · [Featured project](#featured-project) · [Explore portfolio](#portfolio) · [CV](https://github.com/reinaqose/my-cv) · [All repositories](https://github.com/reinaqose?tab=repositories)
 
 ## Featured project
 
