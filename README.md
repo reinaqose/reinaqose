@@ -1,8 +1,6 @@
-# Reina Qose
+![Reina Qose · Software development, data analysis, and applied AI](assets/profile-banner.svg)
 
-**Software development · Data analysis · Applied AI**
-
-[CV](https://github.com/reinaqose/my-cv) · [All repositories](https://github.com/reinaqose?tab=repositories)
+[CV](https://github.com/reinaqose/my-cv)  ·  [All repositories](https://github.com/reinaqose?tab=repositories)
 
 ## Featured project
 
