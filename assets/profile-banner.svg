@@ -1,21 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title description">
-  <title id="title">Reina Qose</title>
-  <desc id="description">Software development, data analysis, and applied AI</desc>
-  <defs>
-    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#101a2e"/>
-      <stop offset="1" stop-color="#173550"/>
-    </linearGradient>
-  </defs>
-  <rect width="960" height="216" rx="18" fill="url(#background)"/>
-  <g fill="none" stroke="#74d8c7" stroke-width="2" opacity=".6">
-    <path d="M704 155L752 109L798 124L845 66L900 83"/>
-    <path d="M704 170H900M704 129H900M704 88H900M704 47H900" opacity=".28"/>
-  </g>
-  <g fill="#a1eedf">
-    <circle cx="704" cy="155" r="5"/><circle cx="752" cy="109" r="5"/><circle cx="798" cy="124" r="5"/><circle cx="845" cy="66" r="5"/><circle cx="900" cy="83" r="5"/>
-  </g>
-  <path d="M52 54H103" stroke="#72e0c8" stroke-width="4" stroke-linecap="round"/>
-  <text x="50" y="116" fill="#f5f8ff" font-family="system-ui, sans-serif" font-size="54" font-weight="700">Reina Qose</text>
-  <text x="52" y="155" fill="#b9d4e8" font-family="system-ui, sans-serif" font-size="23">Software development · Data analysis · Applied AI</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="244" viewBox="0 0 960 244" role="img" aria-labelledby="title description">
+<title id="title">Reina Qose</title><desc id="description">Software development, data analysis, and applied AI</desc>
+<defs><linearGradient id="background" x1="0%" y1="100%" x2="100%" y2="0%"><stop stop-color="#0c1524"/><stop offset="1" stop-color="#1a3d50"/></linearGradient><linearGradient id="bars" x1="0%" y1="100%" x2="0%" y2="0%"><stop stop-color="#398975"/><stop offset="1" stop-color="#9bead5"/></linearGradient></defs>
+<rect width="960" height="244" rx="18" fill="url(#background)"/>
+<rect x="25" y="25" width="910" height="194" rx="12" fill="none" stroke="#83b9c2" stroke-opacity=".45"/>
+<path d="M579 25V219M609 70H903M609 107H903M609 144H903M609 181H903" fill="none" stroke="#9bead5" stroke-opacity=".23"/>
+<g fill="url(#bars)"><rect x="622" y="128" width="32" height="53" rx="4"/><rect x="670" y="102" width="32" height="79" rx="4" opacity=".64"/><rect x="718" y="116" width="32" height="65" rx="4"/><rect x="766" y="79" width="32" height="102" rx="4" opacity=".64"/><rect x="814" y="94" width="32" height="87" rx="4"/><rect x="862" y="59" width="32" height="122" rx="4"/></g>
+<path d="M57 60H100" stroke="#8fe6ce" stroke-width="3" stroke-linecap="round"/>
+<text x="54" y="139" fill="#f2f7fd" font-family="Georgia, serif" font-size="78" letter-spacing="-4">Reina Qose<tspan fill="#8fe6ce">.</tspan></text>
+<text x="58" y="178" fill="#c4d8e6" font-family="system-ui, sans-serif" font-size="19">Software development · Data analysis · Applied AI</text>
 </svg>
