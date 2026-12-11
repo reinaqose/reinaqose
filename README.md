@@ -1,14 +1,16 @@
 ![Reina Qose · Software development, data analysis, and applied AI](assets/profile-banner.svg)
 
-**[Interactive portfolio ↗](https://reinaqose.github.io/reinaqose/)** · [Featured project](#featured-project) · [Explore portfolio](#portfolio) · [CV](https://github.com/reinaqose/my-cv) · [All repositories](https://github.com/reinaqose?tab=repositories)
+<p align="center">
+  <strong><a href="https://reinaqose.github.io/reinaqose/">Open interactive portfolio ↗</a></strong>
+  &nbsp;·&nbsp; <a href="https://github.com/reinaqose/my-cv">CV</a>
+  &nbsp;·&nbsp; <a href="https://github.com/reinaqose?tab=repositories">Repositories</a>
+</p>
 
 ## Featured project
 
-### [TIRANA/41](https://github.com/sarapetro/tirana-41)
+**[TIRANA/41](https://github.com/sarapetro/tirana-41)** · Apartment price analysis, interactive maps, and machine learning.
 
-A team-built web application that estimates apartment prices and lets users explore Tirana’s property market through a map and dashboards.
-
-[Watch the walkthrough](https://github.com/sarapetro/tirana-41#product-showcase) · [Browse the project](https://github.com/sarapetro/tirana-41)
+[Try the demo ↗](https://reinaqose.github.io/reinaqose/#preprocessing) · [Watch the walkthrough](https://github.com/sarapetro/tirana-41#product-showcase)
 
 <details open>
 <summary><strong>My contributions</strong></summary>
