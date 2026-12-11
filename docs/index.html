@@ -7,10 +7,11 @@
 <style>
 :root{color-scheme:dark;--bg:#0c1524;--panel:#142238;--line:#30435c;--ink:#f2f7fd;--muted:#b9c9dd;--mint:#8fe6ce}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:var(--mint);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--mint);outline-offset:4px}main,header,footer{width:min(70rem,calc(100% - 2.5rem));margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0}nav{display:flex;flex-wrap:wrap;gap:1.2rem}.mark{display:grid;place-items:center;width:2.6rem;height:2.6rem;border:1px solid var(--mint);border-radius:50%;font-weight:800;color:var(--ink);text-decoration:none}.hero{padding:clamp(3rem,8vw,7rem) 0 3rem;border-top:1px solid var(--line)}h1,h2,h3,p{margin:0 0 .8rem}h1{font-size:clamp(3.5rem,10vw,8rem);letter-spacing:-.085em;line-height:.94}h2{font-size:clamp(1.8rem,4.5vw,3rem);letter-spacing:-.045em;line-height:1.12}h3{font-size:1.35rem;line-height:1.2}.lead{font-size:clamp(1.1rem,2.5vw,1.45rem);color:var(--muted);max-width:40rem;margin:1.3rem 0}.demo{background:var(--panel);border:1px solid var(--line);border-radius:1.25rem;display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,4vw,3rem);padding:clamp(1.25rem,4vw,3rem);margin-bottom:4rem}.eyebrow{color:var(--mint);font-size:.84rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.muted{color:var(--muted)}.demo p{max-width:38ch}.chart{padding:1.2rem;border-radius:.8rem;background:var(--bg);min-width:0}.controls{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}label{display:grid;gap:.35rem;font-size:.86rem;color:var(--muted)}select,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.55rem;padding:.45rem .65rem}select{width:100%}button{cursor:pointer}button:hover{border-color:var(--mint)}button[aria-pressed=true]{background:var(--mint);color:var(--bg);border-color:var(--mint);font-weight:700}.plot{margin:1.2rem 0 .5rem;display:grid;gap:.65rem}.bar-row{display:grid;grid-template-columns:6rem 1fr 5rem;align-items:center;gap:.55rem;font-size:.86rem}.track{height:.6rem;background:var(--line);border-radius:1rem;overflow:hidden}.bar{display:block;height:100%;background:var(--mint);border-radius:1rem}.value{text-align:right;font-variant-numeric:tabular-nums}.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{padding:1.25rem;border:1px solid var(--line);border-radius:.9rem;background:var(--panel)}.card p{margin-bottom:.65rem}.count{min-height:1.6rem;margin-bottom:.65rem}.projects{padding-bottom:3rem}footer{border-top:1px solid var(--line);color:var(--muted)}[hidden]{display:none!important}@media(max-width:740px){.demo,.cards{grid-template-columns:1fr}}@media(max-width:390px){main,header,footer{width:calc(100% - 1.5rem)}.chart{padding:.8rem}.bar-row{grid-template-columns:5.1rem 1fr 4.3rem;gap:.35rem}}
+.demo{margin-bottom:1.25rem}.cleaning{background:var(--panel);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1.25rem,4vw,3rem);margin-bottom:4rem}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:.65rem}.table-wrap:focus-visible{outline:3px solid var(--mint);outline-offset:3px}.cleaning table{width:100%;border-collapse:collapse;text-align:left;background:var(--bg);font-size:.9rem;white-space:nowrap}.cleaning th,.cleaning td{padding:.65rem clamp(.45rem,2vw,1rem);border-bottom:1px solid var(--line)}.cleaning tr:last-child>*{border-bottom:0}.cleaning thead{color:var(--muted)}.changed{color:var(--mint)}.cleaning-notes{padding-left:1.3rem;color:var(--muted)}.source{margin:1rem 0 0}.row-count{display:block;color:var(--muted);font-size:.72rem}
 </style>
 </head>
 <body>
-<header><a class="mark" href="#top" aria-label="Reina Qose, home">RQ</a><nav aria-label="Main"><a href="#demo">Demo</a><a href="#projects">Projects</a><a href="https://github.com/reinaqose/my-cv">CV</a></nav></header>
+<header><a class="mark" href="#top" aria-label="Reina Qose, home">RQ</a><nav aria-label="Main"><a href="#demo">Demo</a><a href="#preprocessing">Preprocessing</a><a href="#projects">Projects</a><a href="https://github.com/reinaqose/my-cv">CV</a></nav></header>
 <main id="top">
 <section class="hero" aria-labelledby="name"><h1 id="name">Reina Qose</h1><p class="lead">Software development, data analysis, and applied AI.</p><a href="https://github.com/reinaqose">GitHub profile ↗</a></section>
 <section class="demo" id="demo" aria-labelledby="demo-title">
@@ -18,6 +19,20 @@
 <div class="chart"><h3>Explore apartment prices</h3><p class="muted">Sample data only. Bars show average asking price per square metre by zone.</p>
 <div class="controls"><label>Zone<select id="zone"><option value="all">All zones</option><option value="Centre">Centre</option><option value="Astir">Astir</option><option value="Komuna">Komuna e Parisit</option></select></label><label>Apartment size<select id="size"><option value="all">All sizes</option><option value="small">Under 80 m²</option><option value="large">80 m² and above</option></select></label></div>
 <div id="plot" class="plot" aria-label="Average price per square metre by zone"></div><p id="sample-count" class="muted" role="status"></p><noscript>Enable JavaScript to use the filters.</noscript></div></section>
+<section class="cleaning" id="preprocessing" aria-labelledby="preprocessing-title">
+<h2 id="preprocessing-title">From raw listings to cleaned data</h2>
+<p class="muted">Switch views to see three TIRANA/41 cleaning rules applied to illustrative records.</p>
+<div class="filters" role="group" aria-label="Preprocessing view"><button type="button" data-view="raw" aria-controls="raw-data" aria-pressed="true">Raw data</button><button type="button" data-view="cleaned" aria-controls="cleaned-data" aria-pressed="false">Cleaned data</button></div>
+<p id="cleaning-status" class="muted" role="status">Raw data · 3 sample rows</p>
+<div class="table-wrap" id="raw-data" tabindex="0" role="region" aria-label="Raw sample listings">
+<table><thead><tr><th scope="col">Listing</th><th scope="col">Size</th><th scope="col">Asking price</th><th scope="col">Elevator</th></tr></thead>
+<tbody><tr><th scope="row">A</th><td>−72 m²</td><td>€144,000</td><td>Yes</td></tr><tr><th scope="row">B</th><td>88 m²</td><td>€158,400</td><td>Missing</td></tr><tr><th scope="row">C</th><td>65 m²</td><td>€1,200</td><td>Yes</td></tr></tbody></table></div>
+<div id="cleaned-data" hidden><div class="table-wrap" tabindex="0" role="region" aria-label="Cleaned sample listings">
+<table><thead><tr><th scope="col">Listing</th><th scope="col">Size</th><th scope="col">Asking price</th><th scope="col">Elevator</th></tr></thead>
+<tbody><tr><th scope="row">A</th><td><strong class="changed">72 m²</strong></td><td>€144,000</td><td>Yes</td></tr><tr><th scope="row">B</th><td>88 m²</td><td>€158,400</td><td><strong class="changed">No</strong></td></tr></tbody></table></div>
+<ul class="cleaning-notes"><li><strong>A:</strong> The negative size is converted to its absolute value.</li><li><strong>B:</strong> A missing elevator flag defaults to false in the display dataset.</li><li><strong>C:</strong> The listing is excluded because its price and price per m² fall below the pipeline’s bounds.</li></ul></div>
+<p class="source"><a href="https://github.com/sarapetro/tirana-41/blob/main/backend/preprocessing.py">View the preprocessing code ↗</a></p>
+</section>
 <section class="projects" id="projects" aria-labelledby="projects-title"><h2 id="projects-title">Projects</h2>
 <div class="filters" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="data" aria-pressed="false">Data analysis</button><button type="button" data-filter="software" aria-pressed="false">Software development</button><button type="button" data-filter="ai" aria-pressed="false">Applied AI</button></div><p class="count muted" id="project-count" role="status"></p>
 <div class="cards">
@@ -28,6 +43,18 @@
 </div></section></main>
 <footer><span>Reina Qose</span><a href="https://github.com/reinaqose?tab=repositories">All repositories ↗</a></footer>
 <script>
+const viewButtons = [...document.querySelectorAll('[data-view]')];
+const rawTable = document.querySelector('#raw-data');
+const cleanedTable = document.querySelector('#cleaned-data');
+const cleaningStatus = document.querySelector('#cleaning-status');
+viewButtons.forEach(button => button.addEventListener('click', () => {
+  const showCleaned = button.dataset.view === 'cleaned';
+  rawTable.hidden = showCleaned;
+  cleanedTable.hidden = !showCleaned;
+  viewButtons.forEach(control => control.setAttribute('aria-pressed', String(control === button)));
+  cleaningStatus.textContent = showCleaned ? 'Cleaned data · 2 sample rows kept, 1 excluded' : 'Raw data · 3 sample rows';
+}));
+
 const filters = [...document.querySelectorAll('[data-filter]')];
 const projects = [...document.querySelectorAll('[data-categories]')];
 const projectCount = document.querySelector('#project-count');
@@ -66,6 +93,10 @@ function drawChart() {
     row.className = 'bar-row';
     const label = document.createElement('span');
     label.textContent = name;
+    const count = document.createElement('small');
+    count.className = 'row-count';
+    count.textContent = group.length + (group.length === 1 ? ' listing' : ' listings');
+    label.append(count);
     const track = document.createElement('span');
     track.className = 'track';
     track.setAttribute('aria-hidden', 'true');
