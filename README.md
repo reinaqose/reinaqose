@@ -1,4 +1,4 @@
-[![Reina Qose · Software development, data analysis, and applied AI. Open portfolio.](assets/profile-banner.svg)](https://reinaqose.github.io/reinaqose/)
+[![Reina Qose · Software development, data analysis, and applied AI. Open portfolio.](assets/profile-banner.svg?v=2)](https://reinaqose.github.io/reinaqose/)
 
 <p align="center">
   <strong><a href="https://reinaqose.github.io/reinaqose/">Open interactive portfolio ↗</a></strong>
