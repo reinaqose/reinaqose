@@ -1,7 +1,7 @@
 [![Reina Qose · Software development, data analysis, and applied AI. Open portfolio.](https://raw.githubusercontent.com/reinaqose/reinaqose/9322fda2be1e4e2440b1e8ad557fd2a150365884/assets/profile-banner.svg)](https://reinaqose.github.io/reinaqose/)
 
 <p align="center">
-  <strong><a href="https://reinaqose.github.io/reinaqose/">Open interactive portfolio ↗</a></strong>
+  <strong><a href="https://reinaqose.github.io/reinaqose/">Open CV &amp; portfolio ↗</a></strong>
   &nbsp;·&nbsp; <a href="https://github.com/reinaqose/my-cv">CV</a>
   &nbsp;·&nbsp; <a href="https://github.com/reinaqose?tab=repositories">Repositories</a>
 </p>
@@ -10,7 +10,7 @@
 
 **[TIRANA/41](https://github.com/sarapetro/tirana-41)** · Apartment price analysis, interactive maps, and machine learning.
 
-[Try the demo ↗](https://reinaqose.github.io/reinaqose/#preprocessing) · [Watch the walkthrough](https://github.com/sarapetro/tirana-41#product-showcase)
+[Watch the walkthrough](https://github.com/sarapetro/tirana-41#product-showcase)
 
 <details open>
 <summary><strong>My contributions</strong></summary>
