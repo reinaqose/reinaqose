@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reina Qose | Portfolio</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1524;--panel:#142238;--line:#30435c;--ink:#f2f7fd;--muted:#b9c9dd;--mint:#8fe6ce}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:var(--mint);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--mint);outline-offset:4px}main,header,footer{width:min(70rem,calc(100% - 2.5rem));margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0}nav{display:flex;flex-wrap:wrap;gap:1.2rem}.mark{display:grid;place-items:center;width:2.6rem;height:2.6rem;border:1px solid var(--mint);border-radius:50%;font-weight:800;color:var(--ink);text-decoration:none}.hero{padding:clamp(3rem,8vw,7rem) 0 3rem;border-top:1px solid var(--line)}h1,h2,h3,p{margin:0 0 .8rem}h1{font-size:clamp(3.5rem,10vw,8rem);letter-spacing:-.085em;line-height:.94}h2{font-size:clamp(1.8rem,4.5vw,3rem);letter-spacing:-.045em;line-height:1.12}h3{font-size:1.35rem;line-height:1.2}.lead{font-size:clamp(1.1rem,2.5vw,1.45rem);color:var(--muted);max-width:40rem;margin:1.3rem 0}.demo{background:var(--panel);border:1px solid var(--line);border-radius:1.25rem;display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,4vw,3rem);padding:clamp(1.25rem,4vw,3rem);margin-bottom:4rem}.eyebrow{color:var(--mint);font-size:.84rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.muted{color:var(--muted)}.demo p{max-width:38ch}.chart{padding:1.2rem;border-radius:.8rem;background:var(--bg);min-width:0}.controls{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}label{display:grid;gap:.35rem;font-size:.86rem;color:var(--muted)}select,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.55rem;padding:.45rem .65rem}select{width:100%}button{cursor:pointer}button:hover{border-color:var(--mint)}button[aria-pressed=true]{background:var(--mint);color:var(--bg);border-color:var(--mint);font-weight:700}.plot{margin:1.2rem 0 .5rem;display:grid;gap:.65rem}.bar-row{display:grid;grid-template-columns:6rem 1fr 5rem;align-items:center;gap:.55rem;font-size:.86rem}.track{height:.6rem;background:var(--line);border-radius:1rem;overflow:hidden}.bar{display:block;height:100%;background:var(--mint);border-radius:1rem}.value{text-align:right;font-variant-numeric:tabular-nums}.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{padding:1.25rem;border:1px solid var(--line);border-radius:.9rem;background:var(--panel)}.card p{margin-bottom:.65rem}.count{min-height:1.6rem;margin-bottom:.65rem}.projects{padding-bottom:3rem}footer{border-top:1px solid var(--line);color:var(--muted)}[hidden]{display:none!important}@media(max-width:740px){.demo,.cards{grid-template-columns:1fr}}@media(max-width:390px){main,header,footer{width:calc(100% - 1.5rem)}.chart{padding:.8rem}.bar-row{grid-template-columns:5.1rem 1fr 4.3rem;gap:.35rem}}
+</style>
+</head>
+<body>
+<header><a class="mark" href="#top" aria-label="Reina Qose, home">RQ</a><nav aria-label="Main"><a href="#demo">Demo</a><a href="#projects">Projects</a><a href="https://github.com/reinaqose/my-cv">CV</a></nav></header>
+<main id="top">
+<section class="hero" aria-labelledby="name"><h1 id="name">Reina Qose</h1><p class="lead">Software development, data analysis, and applied AI.</p><a href="https://github.com/reinaqose">GitHub profile ↗</a></section>
+<section class="demo" id="demo" aria-labelledby="demo-title">
+<div><p class="eyebrow">Featured project</p><h2 id="demo-title">TIRANA/41</h2><p>A team-built application for exploring apartment prices in Tirana.</p><p class="muted"><strong>My contribution</strong> — Data preprocessing and exploratory data analysis.</p><a href="https://github.com/sarapetro/tirana-41#product-showcase">View the project walkthrough ↗</a></div>
+<div class="chart"><h3>Explore apartment prices</h3><p class="muted">Sample data only. Bars show average asking price per square metre by zone.</p>
+<div class="controls"><label>Zone<select id="zone"><option value="all">All zones</option><option value="Centre">Centre</option><option value="Astir">Astir</option><option value="Komuna">Komuna e Parisit</option></select></label><label>Apartment size<select id="size"><option value="all">All sizes</option><option value="small">Under 80 m²</option><option value="large">80 m² and above</option></select></label></div>
+<div id="plot" class="plot" aria-label="Average price per square metre by zone"></div><p id="sample-count" class="muted" role="status"></p><noscript>Enable JavaScript to use the filters.</noscript></div></section>
+<section class="projects" id="projects" aria-labelledby="projects-title"><h2 id="projects-title">Projects</h2>
+<div class="filters" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="data" aria-pressed="false">Data analysis</button><button type="button" data-filter="software" aria-pressed="false">Software development</button><button type="button" data-filter="ai" aria-pressed="false">Applied AI</button></div><p class="count muted" id="project-count" role="status"></p>
+<div class="cards">
+<article class="card" data-categories="data software ai"><h3>TIRANA/41</h3><p class="muted">Apartment market exploration and price estimation.</p><a href="https://github.com/sarapetro/tirana-41">View TIRANA/41 ↗</a></article>
+<article class="card" data-categories="data"><h3>Tirana Summer Climate Analysis</h3><p class="muted">Exploratory analysis of Tirana’s summer climate data.</p><a href="https://github.com/reinaqose/tirana-summer-climate-analysis">View climate analysis ↗</a></article>
+<article class="card" data-categories="software"><h3>Expense Management System</h3><p class="muted">A C++ application for tracking income and expenses and generating reports.</p><a href="https://github.com/reinaqose/expense-management-system">View expense manager ↗</a></article>
+<article class="card" data-categories="ai"><h3>Modern AI</h3><p class="muted">Applied AI coursework and exercises.</p><a href="https://github.com/reinaqose/holbertonschool-modern_ai">View Modern AI ↗</a></article>
+</div></section></main>
+<footer><span>Reina Qose</span><a href="https://github.com/reinaqose?tab=repositories">All repositories ↗</a></footer>
+<script>
+const filters = [...document.querySelectorAll('[data-filter]')];
+const projects = [...document.querySelectorAll('[data-categories]')];
+const projectCount = document.querySelector('#project-count');
+function filterProjects(selected) {
+  filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === selected)));
+  projects.forEach(project => {
+    project.hidden = selected !== 'all' && !project.dataset.categories.split(' ').includes(selected);
+  });
+  const count = projects.filter(project => !project.hidden).length;
+  projectCount.textContent = count + (count === 1 ? ' project' : ' projects');
+}
+filters.forEach(button => button.addEventListener('click', () => filterProjects(button.dataset.filter)));
+filterProjects('all');
+
+const sample = [
+  {zone:'Centre', size:62, price:148800}, {zone:'Centre', size:95, price:209000},
+  {zone:'Centre', size:78, price:195000}, {zone:'Astir', size:68, price:95200},
+  {zone:'Astir', size:105, price:136500}, {zone:'Astir', size:83, price:112050},
+  {zone:'Komuna', size:71, price:127800}, {zone:'Komuna', size:92, price:156400},
+  {zone:'Komuna', size:110, price:203500}
+];
+const labels = {Centre:'Centre', Astir:'Astir', Komuna:'Komuna e Parisit'};
+const euro = new Intl.NumberFormat('en', {style:'currency', currency:'EUR', maximumFractionDigits:0});
+const zone = document.querySelector('#zone');
+const size = document.querySelector('#size');
+const plot = document.querySelector('#plot');
+const sampleCount = document.querySelector('#sample-count');
+function drawChart() {
+  const rows = sample.filter(item => (zone.value === 'all' || zone.value === item.zone) && (size.value === 'all' || (item.size < 80 ? 'small' : 'large') === size.value));
+  plot.replaceChildren();
+  for (const [key, name] of Object.entries(labels)) {
+    const group = rows.filter(item => item.zone === key);
+    if (group.length === 0) continue;
+    const average = group.reduce((total, item) => total + item.price / item.size, 0) / group.length;
+    const row = document.createElement('div');
+    row.className = 'bar-row';
+    const label = document.createElement('span');
+    label.textContent = name;
+    const track = document.createElement('span');
+    track.className = 'track';
+    track.setAttribute('aria-hidden', 'true');
+    const bar = document.createElement('span');
+    bar.className = 'bar';
+    bar.style.width = Math.min(100, average / 3000 * 100) + '%';
+    track.append(bar);
+    const amount = document.createElement('span');
+    amount.className = 'value';
+    amount.textContent = euro.format(average);
+    row.append(label, track, amount);
+    plot.append(row);
+  }
+  sampleCount.textContent = rows.length + (rows.length === 1 ? ' sample listing' : ' sample listings');
+}
+zone.addEventListener('change', drawChart);
+size.addEventListener('change', drawChart);
+drawChart();
+</script>
+</body></html>
