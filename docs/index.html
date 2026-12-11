@@ -1,159 +1,41 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Reina Qose | Portfolio</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Reina Qose’s online CV and project portfolio in software development, data analysis, and applied AI.">
+<title>Reina Qose | CV & Portfolio</title>
 <style>
-:root{color-scheme:dark;--bg:#0c1524;--panel:#142238;--line:#30435c;--ink:#f2f7fd;--muted:#b9c9dd;--mint:#8fe6ce}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.6 system-ui,sans-serif}a{color:var(--mint);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid var(--mint);outline-offset:4px}main,header,footer{width:min(70rem,calc(100% - 2.5rem));margin:auto}header,footer{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1.2rem 0}nav{display:flex;flex-wrap:wrap;gap:1.2rem}.mark{display:grid;place-items:center;width:2.6rem;height:2.6rem;border:1px solid var(--mint);border-radius:50%;font-weight:800;color:var(--ink);text-decoration:none}.hero{padding:clamp(3rem,8vw,7rem) 0 3rem;border-top:1px solid var(--line)}h1,h2,h3,p{margin:0 0 .8rem}h1{font-size:clamp(3.5rem,10vw,8rem);letter-spacing:-.085em;line-height:.94}h2{font-size:clamp(1.8rem,4.5vw,3rem);letter-spacing:-.045em;line-height:1.12}h3{font-size:1.35rem;line-height:1.2}.lead{font-size:clamp(1.1rem,2.5vw,1.45rem);color:var(--muted);max-width:40rem;margin:1.3rem 0}.demo{background:var(--panel);border:1px solid var(--line);border-radius:1.25rem;display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,4vw,3rem);padding:clamp(1.25rem,4vw,3rem);margin-bottom:4rem}.eyebrow{color:var(--mint);font-size:.84rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase}.muted{color:var(--muted)}.demo p{max-width:38ch}.chart{padding:1.2rem;border-radius:.8rem;background:var(--bg);min-width:0}.controls{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}label{display:grid;gap:.35rem;font-size:.86rem;color:var(--muted)}select,button{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:.55rem;padding:.45rem .65rem}select{width:100%}button{cursor:pointer}button:hover{border-color:var(--mint)}button[aria-pressed=true]{background:var(--mint);color:var(--bg);border-color:var(--mint);font-weight:700}.plot{margin:1.2rem 0 .5rem;display:grid;gap:.65rem}.bar-row{display:grid;grid-template-columns:6rem 1fr 5rem;align-items:center;gap:.55rem;font-size:.86rem}.track{height:.6rem;background:var(--line);border-radius:1rem;overflow:hidden}.bar{display:block;height:100%;background:var(--mint);border-radius:1rem}.value{text-align:right;font-variant-numeric:tabular-nums}.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.card{padding:1.25rem;border:1px solid var(--line);border-radius:.9rem;background:var(--panel)}.card p{margin-bottom:.65rem}.count{min-height:1.6rem;margin-bottom:.65rem}.projects{padding-bottom:3rem}footer{border-top:1px solid var(--line);color:var(--muted)}[hidden]{display:none!important}@media(max-width:740px){.demo,.cards{grid-template-columns:1fr}}@media(max-width:390px){main,header,footer{width:calc(100% - 1.5rem)}.chart{padding:.8rem}.bar-row{grid-template-columns:5.1rem 1fr 4.3rem;gap:.35rem}}
-.demo{margin-bottom:1.25rem}.cleaning{background:var(--panel);border:1px solid var(--line);border-radius:1.25rem;padding:clamp(1.25rem,4vw,3rem);margin-bottom:4rem}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:.65rem}.table-wrap:focus-visible{outline:3px solid var(--mint);outline-offset:3px}.cleaning table{width:100%;border-collapse:collapse;text-align:left;background:var(--bg);font-size:.9rem;white-space:nowrap}.cleaning th,.cleaning td{padding:.65rem clamp(.45rem,2vw,1rem);border-bottom:1px solid var(--line)}.cleaning tr:last-child>*{border-bottom:0}.cleaning thead{color:var(--muted)}.changed{color:var(--mint)}.cleaning-notes{padding-left:1.3rem;color:var(--muted)}.source{margin:1rem 0 0}.row-count{display:block;color:var(--muted);font-size:.72rem}
-body{background:radial-gradient(ellipse at 80% 0%,#162d43 0%,var(--bg) 45%)}header nav a{color:var(--ink);text-decoration:none;font-size:.9rem}header nav a:hover{color:var(--mint)}.hero{display:grid;grid-template-columns:1fr minmax(0,1fr);gap:clamp(2rem,7vw,6rem);align-items:center;padding:clamp(2.5rem,7vw,6rem) 0 clamp(3rem,7vw,6rem)}.hero h1{font-family:Georgia,serif;font-weight:400;font-size:clamp(4.8rem,10.5vw,9rem);letter-spacing:-.095em;line-height:.79;margin:1.15rem 0 1.4rem}.hero h1 span{color:var(--mint)}.hero .eyebrow{font-size:.75rem}.hero .lead{font-size:clamp(1rem,2vw,1.22rem);max-width:28ch}.hero-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.85rem 1.2rem;margin-top:1.6rem}.primary-link{display:inline-flex;gap:.7rem;align-items:center;background:var(--mint);color:#102235;padding:.65rem 1rem;border-radius:.45rem;text-decoration:none;font-weight:750}.primary-link:hover{background:#b9f7e7}.hero-feature{min-width:0;display:grid;gap:1rem;background:linear-gradient(148deg,#193b50,#101d2e 80%);border:1px solid #4a6a7c;padding:clamp(1.1rem,3vw,2rem);border-radius:1.15rem;text-decoration:none;color:var(--ink);box-shadow:0 1rem 3rem #02081366}.hero-feature:hover{border-color:var(--mint)}.feature-head,.feature-foot{display:flex;justify-content:space-between;gap:1rem;align-items:center}.feature-head{color:var(--mint);letter-spacing:.12em;font-size:.72rem;font-weight:700}.feature-head span:last-child{font-size:1.15rem}.feature-art{min-height:10rem;height:clamp(10rem,23vw,17rem);display:flex;align-items:end;gap:4%;padding:1rem 5% 0;border-bottom:1px solid #65818b;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#8fe6ce24 calc(25% - 1px),#8fe6ce24 25%)}.feature-art i{flex:1;height:var(--height);border-radius:.25rem .25rem 0 0;background:linear-gradient(#9bead5,#398975)}.feature-art i:nth-child(even){background:linear-gradient(#5fa9aa,#295d6d)}.feature-foot strong{display:block;font-family:Georgia,serif;font-size:clamp(1.45rem,3vw,2.15rem);font-weight:500;line-height:1.15}.feature-foot span{display:block;font-size:.81rem;color:var(--muted)}.feature-foot .feature-cta{color:var(--mint);white-space:nowrap}.card:hover{border-color:#648b9a}.projects h2,.cleaning h2,.demo h2{font-family:Georgia,serif;font-weight:400;letter-spacing:-.035em}@media(max-width:740px){.hero{grid-template-columns:1fr;gap:2rem}.hero h1 br{display:none}.hero h1 br::after{content:' '}.hero h1{font-size:clamp(3.5rem,12vw,6rem);line-height:.9}.feature-art{height:10rem}}
-:root{color-scheme:light;--bg:#f1f5fb;--panel:#ffffff;--line:#d1deee;--ink:#112641;--muted:#435975;--mint:#17427f}
-body{background:var(--bg)}header{padding:1.35rem 0}header nav a{color:var(--ink)}.mark{background:#17427f;color:#fff;border-color:#17427f;font-family:Georgia,serif;font-size:1.2rem}.studio{position:relative;isolation:isolate;border-top:1px solid #a4b9d4;padding:clamp(2.8rem,6vw,5.5rem) 0;gap:clamp(1.6rem,5vw,5rem);grid-template-columns:.9fr 1.1fr}.studio::before{content:'';position:absolute;z-index:-1;inset:0 -1rem 0 25%;background:radial-gradient(ellipse at 67% 46%,#c3dbf8 0%,#dce8fa 38%,transparent 70%);pointer-events:none}.studio h1{font-size:clamp(4.3rem,10vw,8.6rem);line-height:.82;letter-spacing:-.095em;color:#122d56;margin:.8rem 0 1.5rem}.studio h1 span{display:block;color:#315fa7;font-style:italic}.studio .eyebrow{color:#3e5e89}.hero-actions .primary-link{background:#17427f;color:#fff;font-weight:700}.hero-actions .primary-link:hover{background:#245ba7}.market{color:#f0f6ff;background:radial-gradient(ellipse at top right,#214b83,#10243f 63%);border:1px solid #426c9f;border-radius:1.2rem 1.2rem 1.2rem .3rem;box-shadow:10px 12px 0 #16356424;padding:clamp(1.15rem,3.5vw,2.2rem);min-width:0}.market-head,.market-foot{display:flex;justify-content:space-between;align-items:start;gap:.65rem}.market-head .eyebrow{color:#bddefe;margin-bottom:.3rem;font-size:.7rem}.market h2{font:400 clamp(1.6rem,4vw,2.5rem)/1 Georgia,serif;letter-spacing:-.035em;margin-bottom:1rem}.sample-tag{border:1px solid #7493bb;color:#eaf3ff;border-radius:2rem;padding:.22rem .55rem;font-size:.67rem;white-space:nowrap}.market-zones{display:flex;gap:.35rem;flex-wrap:wrap}.market-zones button{background:#ffffff0c;color:#edf5ff;border-color:#6386b2;font-size:.76rem;padding:.35rem .6rem}.market-zones button[aria-pressed=true]{background:#c1ddff;color:#16365f;border-color:#c1ddff}.market :focus-visible{outline-color:#d6eaff}.market-metric{display:flex;align-items:baseline;gap:.65rem;flex-wrap:wrap;margin:1rem 0 .35rem}.market-metric strong{font:400 clamp(2rem,5vw,3.1rem)/1 Georgia,serif;color:#cde6ff}.market-metric span{color:#bed2ec;font-size:.8rem}.market-plot{display:flex;align-items:end;gap:.7rem;margin:1rem 0 1.2rem;min-height:8.3rem}.market-column{display:grid;grid-template-rows:auto 6rem auto;gap:.2rem;text-align:center;min-width:0;flex:1;font-size:.71rem;color:#e2edfd}.market-track{height:6rem;display:flex;align-items:end;background:repeating-linear-gradient(to top,transparent 0,transparent calc(33.33% - 1px),#9fbbdf3d calc(33.33% - 1px),#9fbbdf3d 33.33%);border-bottom:1px solid #7596c2;justify-content:center}.market-bar{width:min(60%,3.2rem);background:linear-gradient(#a8d4ff,#4d83cb);border-radius:.3rem .3rem 0 0}.market-foot{border-top:1px solid #6386b2;padding-top:.75rem;flex-wrap:wrap}.market-foot a{color:#d7eaff;font-size:.78rem}.demo,.chart,.cleaning,.card{background:var(--panel)}.chart{border:1px solid var(--line)}.demo .bar{background:linear-gradient(90deg,#3a66a8,#76a9e8)}.cleaning th,.cleaning td{background:#f4f8ff}.changed{color:#24518c}.projects .card{border-radius:.3rem .85rem .85rem .85rem;border-top:3px solid #648ac1}.projects .card:nth-child(2n){border-top-color:#899ed1}.projects .card h3{font:600 1.4rem/1.17 Georgia,serif}.projects .filters button[aria-pressed=true]{background:#20467c;color:white}.projects .card:hover{border-color:#527db9}.projects .cards{gap:1rem 1.3rem}footer{border-color:#a4b9d4}@media(max-width:740px){.studio{grid-template-columns:1fr}.studio::before{inset:8rem -.5rem 0 0}.studio h1{font-size:clamp(4rem,13vw,6rem)}.studio h1 span{display:inline}.market{box-shadow:5px 6px 0 #16356424}}
+:root{color-scheme:light;--ink:#142743;--muted:#435572;--blue:#21589d;--line:#ccd9e9;--paper:#f3f6fb}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.55 system-ui,sans-serif}a{color:var(--blue);text-underline-offset:.22em}a:hover{text-decoration-thickness:2px}a:focus-visible,button:focus-visible{outline:3px solid #3478c6;outline-offset:4px}header,main,footer{width:min(72rem,calc(100% - 2.5rem));margin:auto}header,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.2rem 0}nav,.actions,.filters{display:flex;flex-wrap:wrap;gap:.55rem 1rem;align-items:center}nav a{font-size:.9rem;font-weight:600}.mark{display:grid;place-items:center;width:2.55rem;height:2.55rem;border-radius:50%;background:#143963;color:white;font:1.5rem Georgia,serif;text-decoration:none;flex-shrink:0}.cover{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(1.5rem,4vw,3rem);background:linear-gradient(122deg,#10243f 12%,#174473 100%);color:#f3f8ff;border-radius:1.25rem;padding:clamp(1.6rem,5vw,4.25rem);box-shadow:0 .7rem 2.5rem #14376320}.cover a{color:#d6e9ff}.label{color:#b5d6ff;font-size:.79rem;text-transform:uppercase;letter-spacing:.12em;font-weight:700}h1,h2,h3,p{margin:0}h1{font:400 clamp(3.2rem,8vw,6.6rem)/.94 Georgia,serif;letter-spacing:-.065em;margin:.45rem 0 .75rem}.lead{color:#def0ff;font-size:clamp(1.07rem,2vw,1.3rem);max-width:38ch}.intro{margin:.9rem 0 1.2rem;color:#d4e5f6;max-width:49ch}.primary,button{font:inherit;font-weight:650;border-radius:.45rem;padding:.48rem .8rem;cursor:pointer}.cover .primary{display:inline-block;background:#d9eaff;color:#132d50;text-decoration:none}.cover .primary:hover{background:#fff}.actions button{border:1px solid #9bbfe7;background:transparent;color:#f3f8ff}.skills{align-self:stretch;border:1px solid #89b3df70;background:#ffffff0c;border-radius:.8rem;padding:clamp(1.1rem,2.5vw,1.7rem)}.skills h2{font-size:1.15rem;margin-bottom:.5rem}.skills dl{margin:0}.skills div{padding:.6rem 0;border-top:1px solid #89b3df55}.skills dt{font-weight:700;color:#edf6ff}.skills dd{margin:.12rem 0 0;color:#d1e4f7;font-size:.91rem}.section{padding:clamp(2.25rem,5vw,4rem) 0}.section h2{font:400 clamp(2rem,4vw,3rem)/1.05 Georgia,serif;letter-spacing:-.04em}.section-lead{color:var(--muted);margin:.45rem 0 1rem}.filters{gap:.45rem;margin-bottom:.45rem}.filters button{border:1px solid #a9bed7;background:#fff;color:#254364;font-size:.87rem}.filters button[aria-pressed=true]{background:#193e70;color:#fff;border-color:#193e70}.count{font-size:.84rem;color:var(--muted);margin-bottom:.65rem}.project-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem}.project{display:flex;flex-direction:column;gap:.45rem;padding:1.15rem;border:1px solid var(--line);border-left:4px solid #5b88bf;border-radius:.42rem .75rem .75rem .42rem;background:#fff}.project h3{font:600 1.26rem/1.2 Georgia,serif}.project p{color:var(--muted);font-size:.93rem}.project .field{color:#31547b;font-size:.74rem;text-transform:uppercase;letter-spacing:.07em;font-weight:700}.project .repo{align-self:start;margin-top:auto;padding-top:.2rem;font-size:.88rem;font-weight:650}.coursework{border-top:1px solid var(--line);padding-top:1.8rem}.course-list{padding-left:1.15rem;margin:.85rem 0 0}.course-list li{margin:.35rem 0}footer{border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}[hidden]{display:none!important}@media(max-width:700px){.cover,.project-list{grid-template-columns:1fr}}@media(max-width:390px){header,main,footer{width:calc(100% - 1.35rem)}nav{gap:.55rem}.cover{padding:1.2rem}}
+@media print{body,.cover,.skills,.project{background:white!important;color:#15243a!important;box-shadow:none}main{width:100%}header,footer,.actions,.filters,.count{display:none!important}.cover{border:0;padding:0 0 1rem;grid-template-columns:1.25fr 1fr;gap:.7rem}.cover p,.skills dt,.skills dd{color:#263f5b!important}.skills{border-color:#c2cddd}.skills div{border-color:#d3dce8}h1{font-size:44pt}.section{padding:1rem 0}.project-list{grid-template-columns:repeat(2,minmax(0,1fr))}.project,.coursework{break-inside:avoid}.project[hidden]{display:flex!important}}
 </style>
-</head>
-<body>
-<header><a class="mark" href="#top" aria-label="Reina Qose, home">RQ</a><nav aria-label="Main"><a href="#demo">Demo</a><a href="#preprocessing">Preprocessing</a><a href="#projects">Projects</a><a href="https://github.com/reinaqose/my-cv">CV</a></nav></header>
+</head><body>
+<header><a class="mark" href="#top" aria-label="Reina Qose, top of CV">R</a><nav aria-label="Main"><a href="#overview">Overview</a><a href="#projects">Projects</a><a href="#coursework">Coursework</a></nav></header>
 <main id="top">
-<section class="hero studio" aria-labelledby="name">
-<div class="hero-copy"><p class="eyebrow">Developer portfolio</p><h1 id="name">Reina <span>Qose.</span></h1><p class="lead">I build software and explore data through projects in applied AI.</p><div class="hero-actions"><a class="primary-link" href="#projects">Explore projects <span aria-hidden="true">↘</span></a><a href="https://github.com/reinaqose">GitHub ↗</a></div></div>
-<section class="market" aria-labelledby="market-title">
-<div class="market-head"><div><p class="eyebrow">Tirana property explorer</p><h2 id="market-title">TIRANA/41</h2></div><span class="sample-tag">Sample data</span></div>
-<div class="market-zones" role="group" aria-label="Choose a zone"><button type="button" data-market-zone="Centre" aria-pressed="true">Centre</button><button type="button" data-market-zone="Astir" aria-pressed="false">Astir</button><button type="button" data-market-zone="Komuna" aria-pressed="false">Komuna e Parisit</button></div>
-<div class="market-metric" aria-live="polite"><strong id="market-average"></strong><span>avg. asking price / m²</span></div>
-<div class="market-plot" id="market-plot" aria-label="Sample listing prices per square metre"></div>
-<div class="market-foot"><a href="#preprocessing">See how I cleaned the data ↘</a><a href="#demo">Full demo ↘</a></div>
-</section></section>
-<section class="demo" id="demo" aria-labelledby="demo-title">
-<div><p class="eyebrow">Featured project</p><h2 id="demo-title">TIRANA/41</h2><p>A team-built application for exploring apartment prices in Tirana.</p><p class="muted"><strong>My contribution</strong> — Data preprocessing and exploratory data analysis.</p><a href="https://github.com/sarapetro/tirana-41#product-showcase">View the project walkthrough ↗</a></div>
-<div class="chart"><h3>Explore apartment prices</h3><p class="muted">Sample data only. Bars show average asking price per square metre by zone.</p>
-<div class="controls"><label>Zone<select id="zone"><option value="all">All zones</option><option value="Centre">Centre</option><option value="Astir">Astir</option><option value="Komuna">Komuna e Parisit</option></select></label><label>Apartment size<select id="size"><option value="all">All sizes</option><option value="small">Under 80 m²</option><option value="large">80 m² and above</option></select></label></div>
-<div id="plot" class="plot" aria-label="Average price per square metre by zone"></div><p id="sample-count" class="muted" role="status"></p><noscript>Enable JavaScript to use the filters.</noscript></div></section>
-<section class="cleaning" id="preprocessing" aria-labelledby="preprocessing-title">
-<h2 id="preprocessing-title">From raw listings to cleaned data</h2>
-<p class="muted">Switch views to see three TIRANA/41 cleaning rules applied to illustrative records.</p>
-<div class="filters" role="group" aria-label="Preprocessing view"><button type="button" data-view="raw" aria-controls="raw-data" aria-pressed="true">Raw data</button><button type="button" data-view="cleaned" aria-controls="cleaned-data" aria-pressed="false">Cleaned data</button></div>
-<p id="cleaning-status" class="muted" role="status">Raw data · 3 sample rows</p>
-<div class="table-wrap" id="raw-data" tabindex="0" role="region" aria-label="Raw sample listings">
-<table><thead><tr><th scope="col">Listing</th><th scope="col">Size</th><th scope="col">Asking price</th><th scope="col">Elevator</th></tr></thead>
-<tbody><tr><th scope="row">A</th><td>−72 m²</td><td>€144,000</td><td>Yes</td></tr><tr><th scope="row">B</th><td>88 m²</td><td>€158,400</td><td>Missing</td></tr><tr><th scope="row">C</th><td>65 m²</td><td>€1,200</td><td>Yes</td></tr></tbody></table></div>
-<div id="cleaned-data" hidden><div class="table-wrap" tabindex="0" role="region" aria-label="Cleaned sample listings">
-<table><thead><tr><th scope="col">Listing</th><th scope="col">Size</th><th scope="col">Asking price</th><th scope="col">Elevator</th></tr></thead>
-<tbody><tr><th scope="row">A</th><td><strong class="changed">72 m²</strong></td><td>€144,000</td><td>Yes</td></tr><tr><th scope="row">B</th><td>88 m²</td><td>€158,400</td><td><strong class="changed">No</strong></td></tr></tbody></table></div>
-<ul class="cleaning-notes"><li><strong>A:</strong> The negative size is converted to its absolute value.</li><li><strong>B:</strong> A missing elevator flag defaults to false in the display dataset.</li><li><strong>C:</strong> The listing is excluded because its price and price per m² fall below the pipeline’s bounds.</li></ul></div>
-<p class="source"><a href="https://github.com/sarapetro/tirana-41/blob/main/backend/preprocessing.py">View the preprocessing code ↗</a></p>
+<section class="cover" id="overview" aria-labelledby="name">
+<div><p class="label">CV &amp; portfolio</p><h1 id="name">Reina Qose</h1><p class="lead">Software development · Data analysis · Applied AI</p><p class="intro">I build software and work with data, from cleaning and exploratory analysis to presenting results through interactive tools.</p><div class="actions"><a class="primary" href="https://github.com/reinaqose">GitHub profile ↗</a><button type="button" id="print-cv">Print / Save as PDF</button></div></div>
+<aside class="skills" aria-labelledby="skills"><h2 id="skills">Skills &amp; tools</h2><dl><div><dt>Data analysis</dt><dd>Data preprocessing and exploratory analysis</dd></div><div><dt>Programming</dt><dd>Python and C++</dd></div><div><dt>Technical interests</dt><dd>Machine learning and applied AI</dd></div></dl></aside>
 </section>
-<section class="projects" id="projects" aria-labelledby="projects-title"><h2 id="projects-title">Projects</h2>
-<div class="filters" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="data" aria-pressed="false">Data analysis</button><button type="button" data-filter="software" aria-pressed="false">Software development</button><button type="button" data-filter="ai" aria-pressed="false">Applied AI</button></div><p class="count muted" id="project-count" role="status"></p>
-<div class="cards">
-<article class="card" data-categories="data software ai"><h3>TIRANA/41</h3><p class="muted">Apartment market exploration and price estimation.</p><a href="https://github.com/sarapetro/tirana-41">View TIRANA/41 ↗</a></article>
-<article class="card" data-categories="data"><h3>Tirana Summer Climate Analysis</h3><p class="muted">Exploratory analysis of Tirana’s summer climate data.</p><a href="https://github.com/reinaqose/tirana-summer-climate-analysis">View climate analysis ↗</a></article>
-<article class="card" data-categories="software"><h3>Expense Management System</h3><p class="muted">A C++ application for tracking income and expenses and generating reports.</p><a href="https://github.com/reinaqose/expense-management-system">View expense manager ↗</a></article>
-<article class="card" data-categories="ai"><h3>Modern AI</h3><p class="muted">Applied AI coursework and exercises.</p><a href="https://github.com/reinaqose/holbertonschool-modern_ai">View Modern AI ↗</a></article>
-</div></section></main>
-<footer><span>Reina Qose</span><a href="https://github.com/reinaqose?tab=repositories">All repositories ↗</a></footer>
+<section class="section" id="projects" aria-labelledby="projects-title"><h2 id="projects-title">Projects</h2><p class="section-lead">Selected work across data, software, and AI.</p>
+<div class="filters" role="group" aria-label="Filter projects"><button type="button" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="data" aria-pressed="false">Data analysis</button><button type="button" data-filter="software" aria-pressed="false">Software</button><button type="button" data-filter="ai" aria-pressed="false">Applied AI</button></div><p class="count" id="project-count" role="status"></p>
+<ul class="project-list">
+<li class="project" data-categories="data software ai"><p class="field">Data analysis · Team project</p><h3>TIRANA/41</h3><p>Apartment market exploration and price estimation. I contributed to data preprocessing and exploratory analysis.</p><a class="repo" href="https://github.com/sarapetro/tirana-41">Project repository ↗</a></li>
+<li class="project" data-categories="data"><p class="field">Data analysis</p><h3>Tirana Summer Climate Analysis</h3><p>Exploratory analysis of summer climate data for Tirana.</p><a class="repo" href="https://github.com/reinaqose/tirana-summer-climate-analysis">Project repository ↗</a></li>
+<li class="project" data-categories="software"><p class="field">Software development · C++</p><h3>Expense Management System</h3><p>Application for tracking income and expenses and generating reports.</p><a class="repo" href="https://github.com/reinaqose/expense-management-system">Project repository ↗</a></li>
+<li class="project" data-categories="ai"><p class="field">Applied AI · Coursework</p><h3>Modern AI</h3><p>Repository with applied AI exercises and coursework.</p><a class="repo" href="https://github.com/reinaqose/holbertonschool-modern_ai">Project repository ↗</a></li>
+</ul></section>
+<section class="section coursework" id="coursework" aria-labelledby="coursework-title"><h2 id="coursework-title">Coursework</h2><ul class="course-list"><li><a href="https://github.com/reinaqose/holbertonschool-machine_learning">Machine Learning</a> — Coursework and practice exercises.</li><li><a href="https://github.com/reinaqose/Java-seminars">Java Seminars</a> — Seminar exercises.</li></ul></section>
+</main><footer><span>Reina Qose</span><a href="https://github.com/reinaqose?tab=repositories">All repositories ↗</a></footer>
 <script>
-const viewButtons = [...document.querySelectorAll('[data-view]')];
-const rawTable = document.querySelector('#raw-data');
-const cleanedTable = document.querySelector('#cleaned-data');
-const cleaningStatus = document.querySelector('#cleaning-status');
-viewButtons.forEach(button => button.addEventListener('click', () => {
-  const showCleaned = button.dataset.view === 'cleaned';
-  rawTable.hidden = showCleaned;
-  cleanedTable.hidden = !showCleaned;
-  viewButtons.forEach(control => control.setAttribute('aria-pressed', String(control === button)));
-  cleaningStatus.textContent = showCleaned ? 'Cleaned data · 2 sample rows kept, 1 excluded' : 'Raw data · 3 sample rows';
-}));
-
-const filters = [...document.querySelectorAll('[data-filter]')];
+const controls = [...document.querySelectorAll('[data-filter]')];
 const projects = [...document.querySelectorAll('[data-categories]')];
-const projectCount = document.querySelector('#project-count');
-function filterProjects(selected) {
-  filters.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === selected)));
-  projects.forEach(project => {
-    project.hidden = selected !== 'all' && !project.dataset.categories.split(' ').includes(selected);
-  });
-  const count = projects.filter(project => !project.hidden).length;
-  projectCount.textContent = count + (count === 1 ? ' project' : ' projects');
+const count = document.querySelector('#project-count');
+function showProjects(filter) {
+  controls.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
+  projects.forEach(project => { project.hidden = filter !== 'all' && !project.dataset.categories.split(' ').includes(filter); });
+  const visible = projects.filter(project => !project.hidden).length;
+  count.textContent = visible + (visible === 1 ? ' project' : ' projects');
 }
-filters.forEach(button => button.addEventListener('click', () => filterProjects(button.dataset.filter)));
-filterProjects('all');
-
-const sample = [
-  {zone:'Centre', size:62, price:148800}, {zone:'Centre', size:95, price:209000},
-  {zone:'Centre', size:78, price:195000}, {zone:'Astir', size:68, price:95200},
-  {zone:'Astir', size:105, price:136500}, {zone:'Astir', size:83, price:112050},
-  {zone:'Komuna', size:71, price:127800}, {zone:'Komuna', size:92, price:156400},
-  {zone:'Komuna', size:110, price:203500}
-];
-const labels = {Centre:'Centre', Astir:'Astir', Komuna:'Komuna e Parisit'};
-const euro = new Intl.NumberFormat('en', {style:'currency', currency:'EUR', maximumFractionDigits:0});
-const zone = document.querySelector('#zone');
-const size = document.querySelector('#size');
-const plot = document.querySelector('#plot');
-const sampleCount = document.querySelector('#sample-count');
-function drawChart() {
-  const rows = sample.filter(item => (zone.value === 'all' || zone.value === item.zone) && (size.value === 'all' || (item.size < 80 ? 'small' : 'large') === size.value));
-  plot.replaceChildren();
-  for (const [key, name] of Object.entries(labels)) {
-    const group = rows.filter(item => item.zone === key);
-    if (group.length === 0) continue;
-    const average = group.reduce((total, item) => total + item.price / item.size, 0) / group.length;
-    const row = document.createElement('div');
-    row.className = 'bar-row';
-    const label = document.createElement('span');
-    label.textContent = name;
-    const count = document.createElement('small');
-    count.className = 'row-count';
-    count.textContent = group.length + (group.length === 1 ? ' listing' : ' listings');
-    label.append(count);
-    const track = document.createElement('span');
-    track.className = 'track';
-    track.setAttribute('aria-hidden', 'true');
-    const bar = document.createElement('span');
-    bar.className = 'bar';
-    bar.style.width = Math.min(100, average / 3000 * 100) + '%';
-    track.append(bar);
-    const amount = document.createElement('span');
-    amount.className = 'value';
-    amount.textContent = euro.format(average);
-    row.append(label, track, amount);
-    plot.append(row);
-  }
-  sampleCount.textContent = rows.length + (rows.length === 1 ? ' sample listing' : ' sample listings');
-}
-zone.addEventListener('change', drawChart);
-size.addEventListener('change', drawChart);
-drawChart();
-const marketButtons = [...document.querySelectorAll('[data-market-zone]')];
-const marketAverage = document.querySelector('#market-average');
-const marketPlot = document.querySelector('#market-plot');
-function renderMarket(selected) {
-  const listings = sample.filter(listing => listing.zone === selected);
-  const values = listings.map(listing => listing.price / listing.size);
-  const mean = values.reduce((sum, value) => sum + value, 0) / values.length;
-  marketAverage.textContent = euro.format(mean);
-  marketButtons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.marketZone === selected)));
-  marketPlot.replaceChildren(...values.map((value, index) => {
-    const column = document.createElement('div');
-    column.className = 'market-column';
-    const price = document.createElement('span');
-    price.textContent = euro.format(value);
-    const track = document.createElement('span');
-    track.className = 'market-track';
-    track.setAttribute('aria-hidden', 'true');
-    const bar = document.createElement('span');
-    bar.className = 'market-bar';
-    bar.style.height = Math.min(100, value / 3000 * 100) + '%';
-    track.append(bar);
-    const label = document.createElement('span');
-    label.textContent = 'Listing ' + (index + 1);
-    column.append(price, track, label);
-    return column;
-  }));
-}
-marketButtons.forEach(button => button.addEventListener('click', () => renderMarket(button.dataset.marketZone)));
-renderMarket('Centre');
-</script>
-</body></html>
+controls.forEach(button => button.addEventListener('click', () => showProjects(button.dataset.filter)));
+document.querySelector('#print-cv').addEventListener('click', () => window.print());
+showProjects('all');
+</script></body></html>
